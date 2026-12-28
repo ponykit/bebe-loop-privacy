@@ -2,22 +2,58 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BebeLoop Privacy Policy</title><style>body{max-width:680px;margin:0 auto;padding:24px 20px 64px;font:16px/1.7 system-ui,sans-serif;color:#10302F;background:#EFF4F3}h1{font-size:24px}h2{font-size:18px;margin-top:32px;border-top:1px solid #C4D3D1;padding-top:16px}a{color:#0B5D5B}</style></head>
 <body><h1>BebeLoop Privacy Policy</h1>
-<p>Effective December 25, 2026 · <a href="./" lang="ko">한국어</a> · <a href="./terms-en.html">Terms of Use</a></p>
+<p>Effective December 28, 2026 · <a href="./" lang="ko">한국어</a> · <a href="./terms-en.html">Terms of Use</a></p>
 <h2>1. At a glance</h2>
-<p>BebeLoop (package <code>com.ppumppum.bebeloop</code>) is a baby-care log. What you enter is <strong>stored only on this phone</strong>, and we do not receive it. The app has no internet permission, no ads and no analytics.</p>
+<p>BebeLoop (package <code>com.ppumppum.bebeloop</code>) is a baby-care log. What you enter is <strong>stored on this phone</strong>. It leaves the phone only when you export or transfer it yourself, or <strong>when you turn on family sharing</strong>. With family sharing on, records are encrypted on your phone before they are sent to a server. Only your family’s phones hold the keys, so we cannot read what your records say. The app has no ads and no analytics.</p>
 <h2>2. Information stored on your phone</h2>
-<p>Your baby’s name or nickname and date of birth (both optional); breastfeeding, formula, pumping, solid food, sleep and diaper records with their times; and app settings. These are used only to show your records and totals.</p>
+<p>The app stores what you enter:</p>
+<ul><li>Your baby’s name or nickname and date of birth (both optional)</li>
+<li>Breastfeeding, formula, pumping, solid food, sleep and diaper records (including stool color and consistency)</li>
+<li>Temperature, medication (name and amount) and symptom records</li>
+<li>Height, weight, head circumference, and notes such as vaccinations and doctor visits</li>
+<li>Monthly photos taken in the app</li>
+<li>Medication reminder times and names, medication intervals, and other app settings</li>
+<li>If you turn on family sharing: the name your family sees, this phone’s anonymous number, and the keys that open the records</li></ul>
+<p>Each record keeps the time of the event and the times it was entered and edited. Temperature, medication, symptoms, stool color and consistency, height and weight, vaccinations and doctor visits are information about your baby’s health; you can use the other features without entering them. What you enter is used only to show your records, totals, charts and summaries, to remind you at the times you set, and to share with your family if you turn on family sharing.</p>
+<p><strong>Permissions for reminders.</strong> The app asks for permission to send notifications only when you use medication reminders or reminders for the dates in your notes. The permission to go off at the exact time you set (“Alarms &amp; reminders”) and the permission to know that the phone has restarted, so that reminders continue, are also used only for these reminders. The notification shows the medicine name you entered for a reminder or the title of your note; whether it appears on the lock screen depends on your phone’s notification settings.</p>
+<p><strong>Permissions for the camera and sounds.</strong> The camera is used only to take monthly photos or to scan a family invite QR code, and the app asks the first time you open either screen. Monthly photos are stored inside the app without location information. What the camera sees while scanning is not saved. The permission to keep white noise and lullabies playing while the screen is off is used only while you are playing a sound.</p>
+<p><strong>Internet permission.</strong> The permissions to use the internet and to know whether the phone is online are used only for family sharing.</p>
 <p>If the app closes unexpectedly, it notes the time, the type of error and its location in the code on the phone. Your baby’s name and records are not included.</p>
-<h2>3. When information leaves your phone</h2>
-<p>The app sends nothing by itself. The following happen only when you choose to do them.</p>
+<h2>3. What goes to the server with family sharing on</h2>
+<p>Family sharing starts when you create a family or open an invite you received. After that, the app connects to the server by itself to keep your family’s records in step. No sign-up is needed, and we do not ask for an email address or phone number. If you do not turn it on, the app does not connect to a server.</p>
+<p><strong>Sent locked, so that we cannot read it.</strong> Your baby’s name and date of birth, all records (including health-related records and records you deleted in the app), and the name your family sees. They are encrypted on your phone (AES-256-GCM) before being sent. The keys kept on the server are themselves locked so that only your family’s phones or the invite link can open them. Neither we nor Google, which provides the server, can read the contents.</p>
+<p><strong>What the server can see.</strong></p>
+<ul><li>An anonymous number chosen at random for each phone</li>
+<li>How many phones are in the family and their permissions, when they joined and left, and when invites were created and used</li>
+<li>For each record and each baby’s information: the anonymous numbers of the phones that first entered it and last edited it, when it was stored on the server, how many times it was edited, and whether it is being timed right now</li>
+<li>The IP address used to connect, and connection information that includes the phone model and Android version</li></ul>
+<p>We use this only to keep your family’s records in step, check permissions and prevent abuse. We do not use it for advertising or sell it. Monthly photos, medication reminders and app settings are not sent to the server.</p>
+<p><strong>Who runs the server.</strong> We use Google’s Firebase. How Google handles information is described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<ul><li>Encrypted records and family information: Cloud Firestore, Republic of Korea (Seoul)</li>
+<li>Creating and checking anonymous numbers: Firebase Authentication, United States</li>
+<li>The help page shown when an invite link opens in a browser: Firebase Hosting, countries where Google has facilities</li></ul>
+<p><strong>Transfer to other countries.</strong> Anonymous numbers, IP addresses and connection information go to Firebase Authentication, run by Google LLC in the United States. They are sent over an encrypted internet connection when you turn on family sharing and while you use it, to create and check anonymous numbers and prevent abuse. According to Google, IP addresses are kept for a few weeks. If you open an invite link in a browser, Firebase Hosting keeps the IP address for a few months. If you do not want this, do not turn on family sharing; the other features work the same.</p>
+<p><strong>People you share with.</strong> Someone who joins your family can see all earlier and later records. Anyone who has the invite link or QR code can join once within 24 hours, so send it only to the person you are inviting. The secret part of the invite is not sent to the server when the link is opened. Removing someone from the family cannot delete records that their phone has already received.</p>
+<h2>4. Other ways information leaves your phone</h2>
+<p>The following happen only when you choose to do them.</p>
 <p><strong>Report a problem.</strong> Opens an email draft with the app version, phone maker and model, Android version and a record of unexpected closures. If you review it and send it, we receive it with your email address, use it to fix the problem and reply, and delete it once resolved.</p>
-<p><strong>Export file.</strong> If the record file cannot be opened, you can save it to a place you choose. This file contains your baby’s records as they are.</p>
-<p><strong>Moving to a new phone.</strong> Your phone’s data transfer feature may copy the records to the new phone. Automatic backup to your Google account is turned off.</p>
-<h2>4. Retention and deletion</h2>
-<p>Records stay on the phone until you remove them. Records you delete in the app disappear from the screens and totals but remain in the record file on the phone so that they can be restored. Uninstalling the app or clearing its storage in Android settings removes everything permanently.</p>
-<h2>5. Children’s information</h2>
-<p>The app is meant for parents and caregivers. Information they enter about a baby also stays on the phone, and we cannot see it.</p>
-<h2>6. Contact and changes</h2>
+<p><strong>Backup file.</strong> Saves a password-locked file to a place you choose. It contains your baby’s information, all records (including those you deleted in the app) and app settings, but not medication reminders or monthly photos. If you choose an online location such as a cloud drive, the file is stored by that service under its own policy. The app does not store the password, and if you forget it, we cannot open the file either.</p>
+<p><strong>Export as a table (CSV).</strong> Saves the records you have not deleted to a place you choose. This file is not locked, so anyone who has it can read it.</p>
+<p><strong>Visit summary.</strong> Creates a one-page PDF with your baby’s name and age and the records of the last 24, 48 or 72 hours, and hands it to an app you choose or prints it.</p>
+<p><strong>Handoff summary.</strong> Hands the latest records and today’s totals to an app you choose, as the text shown on the screen.</p>
+<p><strong>Nearby clinics and pharmacies.</strong> When you tap one, the app hands a search word such as “pharmacy” to your map app or browser. This app does not know or share your location. How the map app uses your location is covered by that app’s policy.</p>
+<p><strong>Save to gallery.</strong> When you choose to, the app copies your monthly photos to the phone’s gallery. If your gallery is set to upload to an online service, they may be uploaded there.</p>
+<p><strong>Export record file.</strong> If the record file cannot be opened, you can save it to a place you choose. This file is not locked and contains your baby’s records as they are.</p>
+<p><strong>Moving to a new phone.</strong> Your phone’s data transfer feature may copy your records, monthly photos, medication reminders, app settings, and your family sharing number and keys to the new phone. Nothing is included in automatic backup to your Google account.</p>
+<h2>5. Retention and deletion</h2>
+<p>Records stay on the phone until you remove them. Records you delete in the app disappear from the screens and totals but remain in the record file on the phone so that they can be restored. Uninstalling the app or clearing its storage in Android settings removes everything from the phone, and it cannot be restored without a backup file.</p>
+<p>Monthly photos you delete in the app are removed from the phone immediately and cannot be restored. Photos you saved to the gallery remain after you uninstall the app.</p>
+<p>Up to five of the most recent visit summary PDFs remain in the app’s temporary folder. Files you saved elsewhere or sent, such as backup files, remain after you uninstall the app, so please delete them yourself.</p>
+<p id="delete"><strong>Deleting records from the server.</strong> Information sent to the server stays there until family sharing ends. When a person with the Manage permission taps Settings → Share with family → Stop sharing, the encrypted records, the babies’ information, the family’s names and the invites are deleted from the server and cannot be restored. Records already received stay on each phone. The random family number and anonymous numbers, and the times sharing was created and ended, remain on the server, but we cannot tell whose they are.</p>
+<p>If you only leave the family, the records you kept together stay on the server for the remaining family. If you uninstall the app without stopping sharing, the encrypted records stay on the server, and because we cannot tell whose they are, we cannot find and delete them. Please stop sharing before you uninstall the app.</p>
+<h2>6. Children’s information</h2>
+<p>The app is meant for parents and caregivers. Information they enter about a baby is on the phone and, with family sharing on, also on the server in encrypted form. Either way, we cannot see the contents.</p>
+<h2>7. Contact and changes</h2>
 <p>Privacy questions: developer 뿜뿜 (Ppumppum), <a href="mailto:ponykit@gmail.com">ponykit@gmail.com</a></p>
 <p>If our practices change, we will update this page and its effective date before the change takes effect in the app.</p>
 </body></html>
